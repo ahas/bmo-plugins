@@ -1,12 +1,13 @@
 {
   "format": 1,
-  "writtenAt": "2026-12-30T08:26:36Z",
+  "writtenAt": "2026-12-30T19:42:38Z",
   "repositories": {
     "ahas/bmo-persona-plugin": {
       "repository": "ahas/bmo-persona-plugin",
-      "queuedAt": "2026-12-30T08:26:36Z",
-      "readAt": "2026-12-30T08:26:36Z",
+      "queuedAt": "2026-12-30T19:42:38Z",
+      "readAt": "2026-12-30T19:42:38Z",
       "pushedAt": "2026-12-30T08:25:29Z",
+      "readAs": 1,
       "plugin": {
         "repository": "ahas/bmo-persona-plugin",
         "commit": "690cbe50832dc4729f400ed2709d625711453005",
