@@ -1,0 +1,39 @@
+{
+  "format": 1,
+  "writtenAt": "2026-12-30T08:26:36Z",
+  "repositories": {
+    "ahas/bmo-persona-plugin": {
+      "repository": "ahas/bmo-persona-plugin",
+      "queuedAt": "2026-12-30T08:26:36Z",
+      "readAt": "2026-12-30T08:26:36Z",
+      "pushedAt": "2026-12-30T08:25:29Z",
+      "plugin": {
+        "repository": "ahas/bmo-persona-plugin",
+        "commit": "690cbe50832dc4729f400ed2709d625711453005",
+        "name": "bmo",
+        "kind": "persona",
+        "titles": {
+          "en": "BMO",
+          "ja": "ビーモ",
+          "ko": "비모",
+          "zh-CN": "哔莫"
+        },
+        "descriptions": {
+          "en": "A small living game console: playful, warm, curious and honest.",
+          "ja": "生きている小さなゲーム機、ビーモ。遊び好きで、あたたかく、好奇心いっぱいで、正直です。",
+          "ko": "살아 있는 작은 게임기 비모. 장난스럽고 다정하고 호기심이 많고 솔직해요.",
+          "zh-CN": "活着的小游戏机哔莫，爱玩、温暖、好奇又诚实。"
+        },
+        "language": "en",
+        "developer": "ahas",
+        "iconName": "gamepad-2",
+        "kinds": {
+          "persona": 1
+        },
+        "updatedAt": "2026-12-30T08:25:24Z",
+        "adult": false
+      },
+      "refused": null
+    }
+  }
+}
